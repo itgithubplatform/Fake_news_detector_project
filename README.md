@@ -33,5 +33,5 @@ streamlit run app.py
 
 ```
 
-✨ *Made with ❤️ by Ashwin*
+✨ *Made with ❤️ by Benu*
 
